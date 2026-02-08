@@ -1,0 +1,5 @@
+{
+  "name": "SheetDash AI",
+  "description": "An intelligent dashboard that transforms your spreadsheet data into interactive visualizations and AI-driven insights. Supports CSV upload and automatic metric detection.",
+  "requestFramePermissions": []
+}
